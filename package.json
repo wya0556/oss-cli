@@ -1,0 +1,32 @@
+{
+  "name": "@yananwang/oss-cli",
+  "version": "1.0.0",
+  "description": "A command line tool for uploading files to OSS",
+  "main": "main.js",
+  "author": "yanan.wya <wya0556@qq.com>",
+  "bin": {
+    "oss": "./bin/oss"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "oss",
+    "upload",
+    "cli",
+    "aliyun"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "ali-oss": "^6.17.1",
+    "chalk": "^5.6.2",
+    "dayjs": "^1.11.19",
+    "yargs": "^17.7.2"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
